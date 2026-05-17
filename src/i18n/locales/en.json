@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact Us"
+  },
+  "hero": {
+    "title": "Power Your Life with",
+    "titleHighlight": "SmartQ Batteries",
+    "subtitle": "Premium quality batteries for all your devices. Available in Saudi Arabia, Nigeria, and UAE.",
+    "cta": "Shop Now",
+    "learnMore": "Learn More"
+  },
+  "features": {
+    "title": "Why Choose SmartQ?",
+    "quality": {
+      "title": "Premium Quality",
+      "desc": "High-performance batteries with long-lasting power"
+    },
+    "warranty": {
+      "title": "2-Year Warranty",
+      "desc": "Full warranty coverage on all our products"
+    },
+    "shipping": {
+      "title": "Fast Delivery",
+      "desc": "Quick shipping across Saudi Arabia, Nigeria, and UAE"
+    },
+    "support": {
+      "title": "24/7 Support",
+      "desc": "Expert technical support team available around the clock"
+    }
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Discover our range of premium batteries",
+    "addToCart": "Add to Cart",
+    "viewDetails": "View Details",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "categories": {
+      "all": "All Products",
+      "car": "Car Batteries",
+      "phone": "Phone Batteries",
+      "laptop": "Laptop Batteries",
+      "home": "Home Batteries"
+    }
+  },
+  "countries": {
+    "title": "Available In",
+    "saudi": "Saudi Arabia",
+    "nigeria": "Nigeria",
+    "uae": "UAE"
+  },
+  "about": {
+    "title": "About SmartQ",
+    "subtitle": "Your Trusted Battery Partner",
+    "story": {
+      "title": "Our Story",
+      "desc": "SmartQ was founded with a simple mission: to provide high-quality, reliable batteries to customers across the Middle East and Africa. Since our inception, we've been committed to excellence, innovation, and customer satisfaction."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "desc": "To empower our customers' lives by providing premium energy solutions that are reliable, sustainable, and affordable."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "desc": "To become the leading battery provider in the Middle East and Africa, known for quality, innovation, and exceptional customer service."
+    },
+    "stats": {
+      "customers": "Happy Customers",
+      "products": "Products",
+      "countries": "Countries",
+      "years": "Years Experience"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "country": "Select Country",
+      "message": "Your Message",
+      "submit": "Send Message"
+    },
+    "info": {
+      "title": "Get In Touch",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Working Hours"
+    }
+  },
+  "footer": {
+    "description": "Your trusted partner for premium quality batteries. Powering your devices across Saudi Arabia, Nigeria, and UAE.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "followUs": "Follow Us",
+    "copyright": "2024 SmartQ. All rights reserved."
+  },
+  "productDetails": {
+    "backToProducts": "Back to Products",
+    "notFound": "Product Not Found",
+    "notFoundDesc": "Sorry, we couldn't find the product you're looking for.",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "quantity": "Quantity",
+    "addToCart": "Add to Cart",
+    "wishlist": "Wishlist",
+    "sku": "SKU",
+    "keyFeatures": "Key Features",
+    "specifications": "Specifications",
+    "reviews": "Reviews",
+    "relatedProducts": "Related Products"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success!",
+    "currency": {
+      "sar": "SAR",
+      "ngn": "NGN",
+      "aed": "AED"
+    }
+  }
+}
